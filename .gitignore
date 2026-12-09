@@ -1,0 +1,10 @@
+# 渲染 / 导出产物
+*.html
+*.pdf
+
+# 本地 agent 说明
+AGENTS.md
+CLAUDE.md
+
+# 系统文件
+.DS_Store
